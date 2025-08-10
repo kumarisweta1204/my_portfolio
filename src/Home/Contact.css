@@ -1,0 +1,181 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Section */
+.contact-section {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #1f2024;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* Title */
+.contact-section h2 {
+  text-align: center;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  margin-bottom: 40px;
+  color: #fdfdfd;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Form Container */
+.contact-form {
+  width: 90%;
+  max-width: 900px;
+  background: #5b0c7a;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 15px;
+  max-height: 90vh;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+.contact-form::-webkit-scrollbar {
+  width: 0;
+  background-color: transparent;
+}
+
+/* Make some fields full width */
+.form-group-full {
+  grid-column: 1 / -1;
+}
+
+/* Individual Form Group */
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 400;
+  margin-bottom: 8px;
+  font-size: 15px;
+  color: #f7f9fc;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 14px 16px;
+  font-size: 15px;
+  border: 1.5px solid #d1d5db;
+  border-radius: 10px;
+  background-color: #fafafa;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+  resize: vertical;
+  min-height: 28px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #4a90e2;
+  background-color: #fff;
+  outline: none;
+  box-shadow: 0 0 6px #4a90e2aa;
+}
+
+/* Error messages */
+.error {
+  color: #e53e3e;
+  font-size: 13px;
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+/* Submit Button */
+.submit-btn {
+  grid-column: 1 / -1;
+  padding: 16px;
+  font-size: clamp(14px, 1.5vw, 18px);
+  font-weight: 700;
+  background-color: #84e24a;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+  margin: 0 auto;
+  display: block;
+}
+
+.submit-btn:hover,
+.submit-btn:focus {
+  background-color: #9fbd35;
+  box-shadow: 0 6px 20px rgba(190, 233, 71, 0.9);
+  outline: none;
+}
+
+/* Tablets and below */
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 30px 15px;
+  }
+
+  .contact-section h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+
+  .contact-form {
+    max-width: 100%;
+    padding: 25px 20px;
+    grid-template-columns: 1fr;
+  }
+
+  .form-group-full {
+    grid-column: 1;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+  .contact-section {
+    padding: 25px 12px;
+  }
+
+  .contact-section h2 {
+    font-size: 1.7rem;
+    margin-bottom: 25px;
+  }
+
+  .contact-form {
+    padding: 20px 15px;
+  }
+
+  .form-group label {
+    font-size: 14px;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    font-size: 14px;
+    padding: 12px 14px;
+  }
+
+  .submit-btn {
+    font-size: 16px;
+    padding: 14px;
+  }
+
+  .error {
+    font-size: 12px;
+  }
+}
