@@ -8,10 +8,7 @@
   color: #fff;
 }
 
-.hero-left {
-  flex: 1;
-  max-width: 600px;
-}
+
 
 .hero-left h1 {
   font-size: 3.5rem;
